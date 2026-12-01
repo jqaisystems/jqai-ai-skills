@@ -2,6 +2,8 @@
 
 Public-safe examples for JQ AI Skills.
 
+- [Can the music travel with the video?](embedded-music-handoff.md): audit the finished export, the source file and the actual folder separately.
+
 - [One cut, two reviews](video-cut-sample.md): the same editorial brief checked against a full cut and an untimed frame grid.
 
 - [Publication ledger](publication-ledger-sample.md): two works share a title; only one destination has a verification record.

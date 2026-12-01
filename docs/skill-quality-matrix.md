@@ -1,5 +1,7 @@
 # Skill Quality Matrix
 
+**v0.20.0 scope:** [Client Delivery Auditor](../skills/client-delivery-auditor/SKILL.md) separates file completeness from evidence for each intended use. The [fictional media handoff](examples/embedded-music-handoff.md) compares two exports, their source track and whether either folder can be sent as-is.
+
 **v0.19.0 scope:** [Video cut reviewer](../skills/video-cut-reviewer/SKILL.md) distinguishes a confirmed editorial discrepancy from missing evidence. Compare [the full-cut and grid-only findings](examples/video-cut-sample.md).
 
 **v0.18.0 scope:** [Publication ledger](../skills/publication-ledger/SKILL.md) separates same-title works and keeps contradictory observations visible. The [fictional report](examples/publication-ledger-sample.md) demonstrates evidence classification, not live verification.

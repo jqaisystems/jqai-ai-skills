@@ -10,7 +10,7 @@ Turn completed project work into a checked delivery package with clear status, i
 ## 1. Reconstruct the agreed delivery scope
 
 - Confirm the project root, delivery milestone, recipient, and intended delivery channel.
-- Read the latest brief, proposal, feedback, approval notes, and existing handoff material.
+- Work from the selected files and supplied scope or approval evidence. Ask for the specific missing decision rather than searching for more private material.
 - Use the latest explicit decision when it changes earlier scope.
 - Do not infer pricing, rights, approval, deadlines, or included deliverables.
 - Preserve exact project names, links, dates, formats, and file requirements supplied by the user.
@@ -30,9 +30,12 @@ Check filenames, formats, dimensions, variants, links, versions, accessibility n
 
 ## 3. Prepare the handoff
 
+- Separate **what exists** from **what may be handed over**. For components such as music, fonts or photos, record two uses when relevant: use inside the named finished work, and delivery of the standalone file. For each, identify the intended recipient/use, the supplied evidence alias, conditions and decision. A matching filename, credit line or nearby licence file is not a grant for both uses.
+- Recommend inclusion only when the item is in scope, evidence covers that handoff and the conditions are verified on the exact deliverable. For a required visible credit, inspect its wording and placement in the actual export, not just the brief or a sidecar. If the credit is wrong or absent, hold that export; if inspection is unavailable, mark the condition unverified.
+- If standalone transfer is explicitly disallowed, leave the source out. If evidence is silent or conflicting, hold it out pending clarification rather than calling it prohibited. Ask the smallest question that would clear the intended use. An optional held source does not block an otherwise verified finished work; a promised held source still leaves the agreed delivery partial. Do not call a mixed folder or archive ready to send if it still contains a held file.
 - Use [assets/client-delivery-handoff-template.md](assets/client-delivery-handoff-template.md).
 - Follow an existing delivery structure when one is already established.
-- Include only final or intentionally shared files in the client package.
+- List exact files recommended for handoff and anything that must stay out. This is an audit of supplied evidence, not legal clearance, a transfer of rights, or permission to send.
 - Exclude scratch work, backups, raw prompts, logs, databases, account exports, and internal notes.
 - Do not delete, rename, archive, upload, or change access permissions unless requested.
 - Keep client-facing instructions separate from internal continuation notes.

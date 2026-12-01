@@ -203,7 +203,7 @@ Use this bundle when approved feedback must become a verified implementation and
 1. Use `implement-client-feedback` to normalize the latest authoritative notes into a decision matrix.
 2. Implement only confirmed in-scope changes and record evidence for each row.
 3. Use `website-change-verifier` to test the supported source, build, route, content, and browser layers.
-4. Use `client-delivery-auditor` to compare the verified package with the promised deliverables.
+4. Use `client-delivery-auditor` to compare the package with the promised deliverables. A media review can verify a visible credit; it cannot authorize handing over the underlying asset. See the [embedded music handoff](embedded-music-handoff.md).
 5. Review the generic handoff and unsent email draft before any external action.
 
 ### Example Prompts

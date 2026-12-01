@@ -18,7 +18,7 @@ Every install command in this catalogue includes `-DryRun` and the chosen target
 
 ## At A Glance
 
-Inventory: 53 skills in the v0.19.0 candidate.
+Inventory: 53 skills in the v0.20.0 candidate.
 
 - [Video cut reviewer](../skills/video-cut-reviewer/SKILL.md): review a finished cut or an ordered frame grid against the approved shot list. See [one brief reviewed two ways](examples/video-cut-sample.md).
 
@@ -700,7 +700,7 @@ Typical output:
 
 **Typical output:** a delivery audit, unresolved-item list, generic handoff document, and unsent email draft. The skill never sends, uploads, or changes permissions.
 
-**Sample:** [`docs/examples/client-delivery-auditor-sample.md`](examples/client-delivery-auditor-sample.md)
+**Samples:** [Scope and completeness](examples/client-delivery-auditor-sample.md) and [embedded music versus a standalone handoff](examples/embedded-music-handoff.md).
 
 **Install:**
 

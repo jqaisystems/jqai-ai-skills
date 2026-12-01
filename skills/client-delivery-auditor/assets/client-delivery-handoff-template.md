@@ -17,6 +17,20 @@ Delivery status: `Draft | Partial | Ready to send | Sent by user`
 
 ## Client Package
 
+### Use and handoff decisions (internal)
+
+Use a separate row for each proposed use of a component. Record a short evidence alias, not the agreement or correspondence. If evidence conflicts, keep both references.
+
+| File and proposed use | Promised? Recipient / destination | Evidence and scope | Condition checked on which export? | Decision and smallest next step |
+|---|---|---|---|---|
+| Component inside finished work | | | | Include finished work / hold it |
+| Same component as a standalone file | | | | Include separately / explicitly excluded / hold pending evidence |
+
+### Recommended contents
+
+- Exact files eligible for this handoff: `<list>`
+- Actual folder or archive matches that list: Yes / No / Not checked
+- If not, name the item to omit or inspect; do not treat the current bundle as ready. Keep internal evidence out of the recipient's message.
 - Delivery folder or URL: `<location>`
 - Access checked: `Yes | No | Blocked`
 - Included files: `<short summary>`

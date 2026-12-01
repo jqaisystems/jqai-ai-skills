@@ -162,7 +162,7 @@ Every skill ships with public-safe proof: fake-data samples, guides, and checkli
 | Discovery Brief | [`skills/discovery-brief/SKILL.md`](skills/discovery-brief/SKILL.md) | Run a discovery interview and write the brief plus a strategy starter. |
 | Proposal Writer | [`skills/proposal-writer/SKILL.md`](skills/proposal-writer/SKILL.md) | Draft a client proposal from your own service tiers and terms. |
 | Implement Client Feedback | [`skills/implement-client-feedback/SKILL.md`](skills/implement-client-feedback/SKILL.md) | Convert revision notes into scoped changes, protected exclusions, and verified results. |
-| Client Delivery Auditor | [`skills/client-delivery-auditor/SKILL.md`](skills/client-delivery-auditor/SKILL.md) | Audit promised deliverables and prepare a clear handoff plus an unsent delivery message. |
+| Client Delivery Auditor | [`skills/client-delivery-auditor/SKILL.md`](skills/client-delivery-auditor/SKILL.md) | Audit promised files, distinguish embedded use from standalone handoff, and draft an unsent delivery message. |
 | Website Change Verifier | [`skills/website-change-verifier/SKILL.md`](skills/website-change-verifier/SKILL.md) | Verify website changes across routes, rendering, metadata, discovery surfaces, and deployment state. |
 
 ### Content & Research

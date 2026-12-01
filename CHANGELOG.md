@@ -2,6 +2,10 @@
 
 Public release history for JQ AI Skills.
 
+## v0.20.0 scope
+
+[Client Delivery Auditor](skills/client-delivery-auditor/SKILL.md) now records separate decisions for a finished work and its standalone source assets. The [worked handoff](docs/examples/embedded-music-handoff.md) shows why one video can go to its recipient without the accompanying WAV. The library remains at 53 skills.
+
 ## v0.19.0 scope
 
 Add [video-cut-reviewer](skills/video-cut-reviewer/SKILL.md) for editorial review of an existing export. Its [fictional example](docs/examples/video-cut-sample.md) shows which findings survive when only sampled frames are available.
