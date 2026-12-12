@@ -22,6 +22,8 @@ import xml.etree.ElementTree as ET
 from PIL import Image
 from PIL.PngImagePlugin import PngInfo
 
+from native_windows import create_junction
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -176,8 +178,6 @@ class MediaTests(unittest.TestCase):
 
     @unittest.skipUnless(sys.platform == "win32", "Windows junction integration test")
     def test_directory_junction_not_followed(self):
-        shell = shutil.which("pwsh")
-        self.assertIsNotNone(shell, "PowerShell 7 is required for the Windows junction test")
         target = self.root / "target"
         target.mkdir()
         nested = target / "nested.png"
@@ -188,11 +188,7 @@ class MediaTests(unittest.TestCase):
         self.assertEqual(junction.parent, self.root)
         self.assertEqual(target.parent, self.root)
         try:
-            subprocess.run([shell, "-NoProfile", "-Command",
-                "New-Item -ItemType Junction -Path $env:SKILL_TEST_LINK "
-                "-Target $env:SKILL_TEST_TARGET -ErrorAction Stop | Out-Null"],
-                env={**os.environ, "SKILL_TEST_LINK": str(junction), "SKILL_TEST_TARGET": str(target)},
-                check=True, capture_output=True, text=True, timeout=20)
+            create_junction(junction, target)
             self.assertTrue(media.linked(junction))
             self.assertEqual(media.collect(self.root, True), sorted([self.photo, nested]))
             for path in (junction, junction / nested.name):

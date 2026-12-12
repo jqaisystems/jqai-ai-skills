@@ -14,6 +14,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from native_windows import check_bash_startup, create_junction
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -242,17 +244,12 @@ class InstallerTests(unittest.TestCase):
 
     @unittest.skipUnless(os.name == "nt", "Windows junction integration")
     def test_windows_junction_is_preserved(self):
-        shell = shutil.which("pwsh")
-        if not shell:
-            self.fail("PowerShell is required for Windows junction coverage")
         other = self.base / "other"
         other.mkdir()
         (other / "sentinel.txt").write_text("keep", encoding="utf-8")
         self.target.mkdir()
         link = self.target / "sample-skill"
-        subprocess.run([shell, "-NoProfile", "-Command",
-                        "New-Item -ItemType Junction -Path '" + str(link) + "' -Target '" + str(other) + "' | Out-Null"],
-                       check=True, capture_output=True)
+        create_junction(link, other)
         try:
             with self.assertRaises(ValueError):
                 self.run_install(replace=True)
@@ -281,27 +278,32 @@ class InstallerTests(unittest.TestCase):
             self.run_install(replace=True)
         self.assertEqual((self.target / "sample-skill" / "SKILL.md").read_text(), "Fictional first version")
 
-    def test_shell_entrypoints(self):
-        commands = []
-        if shutil.which("pwsh"):
-            commands.append([shutil.which("pwsh"), "-NoProfile", "-File", str(ROOT / "install.ps1"),
-                             "backup-readiness-auditor", "-Target"])
+    def check_wrapper(self, command):
+        target = self.base / "wrapper"
+        for attempt in range(2):
+            result = subprocess.run([*command, str(target)], capture_output=True, text=True, timeout=30)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((target / "backup-readiness-auditor" / "SKILL.md").is_file())
+            if attempt:
+                self.assertIn("unchanged", result.stdout)
+
+    def test_powershell_entrypoint(self):
+        shell = shutil.which("pwsh")
+        if not shell and os.name != "nt":
+            self.skipTest("PowerShell unavailable on this platform")
+        self.assertIsNotNone(shell, "PowerShell 7 required on Windows")
+        self.check_wrapper([shell, "-NoProfile", "-File", str(ROOT / "install.ps1"),
+                            "backup-readiness-auditor", "-Target"])
+
+    def test_bash_entrypoint(self):
         bash = shutil.which("bash")
         if not bash and os.name == "nt" and shutil.which("git"):
             candidate = Path(shutil.which("git")).parent.parent / "bin/bash.exe"
             if candidate.exists():
                 bash = str(candidate)
-        if bash:
-            commands.append([bash, str(ROOT / "install.sh"), "backup-readiness-auditor", "--target"])
-        self.assertTrue(commands, "At least one shell wrapper must be tested")
-        for index, command in enumerate(commands):
-            target = self.base / ("wrapper-" + str(index))
-            result = subprocess.run([*command, str(target)], capture_output=True, text=True, timeout=30)
-            self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertTrue((target / "backup-readiness-auditor" / "SKILL.md").is_file())
-            result = subprocess.run([*command, str(target)], capture_output=True, text=True, timeout=30)
-            self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertIn("unchanged", result.stdout)
+        self.assertIsNotNone(bash, "Bash required for the shell installer check")
+        check_bash_startup(bash)
+        self.check_wrapper([bash, str(ROOT / "install.sh"), "backup-readiness-auditor", "--target"])
 
     def test_complete_library_install_in_disposable_target(self):
         names = sorted(p.name for p in (ROOT / "skills").iterdir()
