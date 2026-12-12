@@ -1,5 +1,13 @@
 # Workflow Bundles
 
+## Brand identity and creative production
+
+[Walk through the four decisions](brand-creative-production.md). Start with logo construction and letterforms. Test colour roles, sequence the portfolio and inspect the exported PDF. Keep artwork selection and publication permission separate.
+
+## Protect the approved artwork
+
+Use [Implement Client Feedback](../../skills/implement-client-feedback/SKILL.md) for requested changes. Before assembling a brochure, give [Visual Revision Reviewer](../../skills/visual-revision-reviewer/SKILL.md) the approved reference, revised still and change brief. Check the [revised credit](event-card-revision.md) independently of the date. Inspect the final export in [PDF Visual Preflight](../../skills/pdf-visual-preflight/SKILL.md) to catch new problems introduced by placement.
+
 ## Review an exported video
 
 Use [media-spec-checker](../../skills/media-spec-checker/SKILL.md) for technical delivery rules and [video-cut-reviewer](../../skills/video-cut-reviewer/SKILL.md) for the shot list, wording, credits and sound. Record the two verdicts separately; neither is publication approval.
