@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Palette Studio"
+  short_description: "Create role-based palettes and measured colour proofs"
+  default_prompt: "Use $brand-palette-studio to develop three distinct palettes and check the intended text pairs."

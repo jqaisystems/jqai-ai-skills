@@ -2,6 +2,10 @@
 
 Public-safe examples for JQ AI Skills.
 
+- [Which logo survives an 18 mm label?](brand-creative-production.md) Follow the decision through colour, portfolio planning and PDF checks.
+
+- [One date change, three reviews](event-card-revision.md) Compare a clipped credit with a credit that cannot be read at preview size.
+
 - [Can the music travel with the video?](embedded-music-handoff.md): audit the finished export, the source file and the actual folder separately.
 
 - [One cut, two reviews](video-cut-sample.md): the same editorial brief checked against a full cut and an untimed frame grid.

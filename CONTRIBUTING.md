@@ -53,3 +53,11 @@ Before opening a pull request or publishing a new skill:
 - Any bundled assets are safe to publish.
 - You have reviewed the skill with `skill-reviewer` or an equivalent safety pass.
 - Any issue or pull request examples use fictional, public, or approved material.
+
+## Native Windows test prerequisites
+
+Use the full suite for release evidence. Run it from the project root.
+
+    python -X utf8 -B -m unittest discover -s tests -p "test_*.py" -v
+
+PowerShell and Bash installers have separate checks. For development on a restricted Windows host, set the process variable `JQAI_RESTRICTED_TESTS=1` for a single run to report two known setup restrictions as skips. The exceptions cover Windows error 5 when creating a disposable junction and the specific access denial when Git Bash fails its version probe. Other setup errors and actual installer failures still fail. CI always runs in strict mode. Retest skipped native checks on a capable host before release.

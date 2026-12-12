@@ -2,6 +2,8 @@
 
 Use this page if you are opening JQ AI Skills for the first time and want the shortest path from overview to first useful run.
 
+For design work, start with the [four-page print studio pitch](docs/examples/brand-creative-production.md). To check an edit against a reference, try the [event-card review](docs/examples/event-card-revision.md).
+
 ## What This Repo Is
 
 JQ AI Skills is a public MIT-licensed library of reusable skill folders for Codex, Claude Code, and similar agentic coding tools.

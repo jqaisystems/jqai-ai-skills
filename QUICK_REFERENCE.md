@@ -1,5 +1,15 @@
 # Quick Reference
 
+**From a logo shortlist to a portfolio proof**
+
+- [Logo Concept Reviewer](skills/logo-concept-reviewer/SKILL.md) | Compare logo ideas and pick a direction to refine.
+- [Brand Palette Studio](skills/brand-palette-studio/SKILL.md) | Create role-based palettes and measured colour proofs.
+- [Portfolio Art Director](skills/portfolio-art-director/SKILL.md) | Curate a portfolio and plan its page sequence.
+- [Visual Revision Reviewer](skills/visual-revision-reviewer/SKILL.md) | Compare requested changes and protected details against the approved still.
+- [PDF Visual Preflight](skills/pdf-visual-preflight/SKILL.md) | Check PDF page sequence, image detail and crop risks.
+
+[Try the fictional brief](docs/examples/brand-creative-production.md).
+
 **Does the finished cut match the brief?** Use [video-cut-reviewer](skills/video-cut-reviewer/SKILL.md). With only stills, report sampled visuals and leave audio and exact timing not checked.
 
 **Where did this work go?** Use [publication-ledger](skills/publication-ledger/SKILL.md) with an inventory and observations. [Example report](docs/examples/publication-ledger-sample.md).

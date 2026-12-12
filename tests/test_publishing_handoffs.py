@@ -21,6 +21,8 @@ from unittest.mock import patch
 
 from PIL import Image, PngImagePlugin
 
+from native_windows import create_junction
+
 ROOT = Path(os.environ.get("SKILL_TEST_ROOT", Path(__file__).resolve().parents[1]))
 SKILLS = ROOT / "skills"
 
@@ -237,10 +239,7 @@ class HandoffTests(unittest.TestCase):
         destination.mkdir()
         (destination / "keep.html").write_text("preserve")
         link = self.build / "junction"
-        command = "New-Item -ItemType Junction -Path '" + str(link).replace("'", "''") + "' -Target '" + str(destination).replace("'", "''") + "' | Out-Null"
-        result = subprocess.run([shutil.which("pwsh") or "powershell.exe", "-NoProfile", "-Command", command],
-                                capture_output=True, text=True)
-        self.assertEqual(result.returncode, 0, "Temporary junction creation failed")
+        create_junction(link, destination)
         with self.assertRaises(handoff.HandoffError):
             self.prepare()
         self.assertEqual((destination / "keep.html").read_text(), "preserve")

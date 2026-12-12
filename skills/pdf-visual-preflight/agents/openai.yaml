@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Visual Preflight"
+  short_description: "Check PDF page sequence, image detail and crop risks"
+  default_prompt: "Use $pdf-visual-preflight to check this PDF against the page plan and separate verified faults from visual questions."

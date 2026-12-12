@@ -2,6 +2,12 @@
 
 Public release history for JQ AI Skills.
 
+## v0.21.0 scope
+
+Five new skills bring the catalog to 58. [Follow the print studio pitch](docs/examples/brand-creative-production.md) to compare logo ideas, measure colour pairs, plan a portfolio and check the exported PDF. [Review the event cards](docs/examples/event-card-revision.md) to see how Visual Revision Reviewer distinguishes a confirmed error from missing evidence.
+
+The palette helper uses standard Python. PDF measurements require PyMuPDF. See the [release notes](docs/announcements/v0.21.0.md) for prerequisites and limits.
+
 ## v0.20.0 scope
 
 [Client Delivery Auditor](skills/client-delivery-auditor/SKILL.md) now records separate decisions for a finished work and its standalone source assets. The [worked handoff](docs/examples/embedded-music-handoff.md) shows why one video can go to its recipient without the accompanying WAV. The library remains at 53 skills.

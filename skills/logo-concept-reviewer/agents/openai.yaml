@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo Concept Reviewer"
+  short_description: "Compare logo ideas and pick a direction to refine"
+  default_prompt: "Use $logo-concept-reviewer to compare these marks against the brief, group related ideas and recommend one direction."

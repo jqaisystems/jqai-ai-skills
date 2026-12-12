@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Revision Reviewer"
+  short_description: "Check a revised still against the approved reference"
+  default_prompt: "Use $visual-revision-reviewer to check the requested edit and protected details in these revised images without changing the files."
