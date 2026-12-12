@@ -18,7 +18,19 @@ Every install command in this catalogue includes `-DryRun` and the chosen target
 
 ## At A Glance
 
-Inventory: 53 skills in the v0.20.0 candidate.
+Inventory: 58 skills in the v0.21.0 candidate.
+
+### Brand identity and creative production
+
+[Worked example](examples/brand-creative-production.md)
+
+- [Logo Concept Reviewer](../skills/logo-concept-reviewer/SKILL.md) | Compare logo ideas and pick a direction to refine.
+- [Brand Palette Studio](../skills/brand-palette-studio/SKILL.md) | Create role-based palettes and measured colour proofs.
+- [Portfolio Art Director](../skills/portfolio-art-director/SKILL.md) | Curate a portfolio and plan its page sequence.
+- [Visual Revision Reviewer](../skills/visual-revision-reviewer/SKILL.md) | Compare stills with the approved reference. [Event-card example](examples/event-card-revision.md).
+- [PDF Visual Preflight](../skills/pdf-visual-preflight/SKILL.md) | Check PDF page sequence, image detail and crop risks.
+
+### Other workflows
 
 - [Video cut reviewer](../skills/video-cut-reviewer/SKILL.md): review a finished cut or an ordered frame grid against the approved shot list. See [one brief reviewed two ways](examples/video-cut-sample.md).
 

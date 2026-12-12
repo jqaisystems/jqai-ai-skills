@@ -1,5 +1,17 @@
 # Skill Quality Matrix
 
+## Brand identity and creative production
+
+[Worked brief and local checks](examples/brand-creative-production.md)
+
+| Skill | Evidence | Limit |
+| --- | --- | --- |
+| [Logo Concept Reviewer](../skills/logo-concept-reviewer/SKILL.md) | Four proof notes | Relative judgement only |
+| [Brand Palette Studio](../skills/brand-palette-studio/SKILL.md) | Three measured routes and SVG output | Opaque sRGB pairs only |
+| [Portfolio Art Director](../skills/portfolio-art-director/SKILL.md) | Four-page plan with a held asset | Selection and sequence only |
+| [Visual Revision Reviewer](../skills/visual-revision-reviewer/SKILL.md) | [Three fictional cards](examples/event-card-revision.md) | A preview can leave exact wording unverified |
+| [PDF Visual Preflight](../skills/pdf-visual-preflight/SKILL.md) | Synthetic PDF checks | Needs visual review and an agreed specification |
+
 **v0.20.0 scope:** [Client Delivery Auditor](../skills/client-delivery-auditor/SKILL.md) separates file completeness from evidence for each intended use. The [fictional media handoff](examples/embedded-music-handoff.md) compares two exports, their source track and whether either folder can be sent as-is.
 
 **v0.19.0 scope:** [Video cut reviewer](../skills/video-cut-reviewer/SKILL.md) distinguishes a confirmed editorial discrepancy from missing evidence. Compare [the full-cut and grid-only findings](examples/video-cut-sample.md).
