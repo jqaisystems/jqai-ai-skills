@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Art Director"
+  short_description: "Curate a portfolio and plan its page sequence"
+  default_prompt: "Use $portfolio-art-director to sequence these projects for a short portfolio and flag missing proof."
